@@ -41,7 +41,7 @@
             </div>
 
             <div class="navbar-end gap-1.5">
-                <label class="swap swap-rotate btn btn-ghost btn-circle btn-sm" title="Ganti tema terang atau gelap">
+                <label class="swap swap-rotate btn btn-ghost btn-circle btn-sm size-11" title="Ganti tema terang atau gelap">
                     <input type="checkbox" value="night" class="theme-controller" aria-label="Ganti tema terang atau gelap" />
                     <svg class="swap-off size-[18px]" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
@@ -54,7 +54,7 @@
                 <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-sm hidden sm:inline-flex">Email saya</a>
 
                 <details class="dropdown dropdown-end lg:hidden">
-                    <summary class="btn btn-ghost btn-sm">Menu</summary>
+                    <summary class="btn btn-ghost btn-sm h-11 px-3">Menu</summary>
                     <ul class="menu dropdown-content z-50 mt-2 w-52 rounded-box bg-base-200 p-2 shadow-xl">
                         <li><a href="#layanan">Layanan</a></li>
                         <li><a href="#karya">Karya</a></li>
@@ -67,8 +67,8 @@
     </header>
 
     <main id="atas">
-        <section class="mx-auto grid max-w-[1200px] gap-12 px-5 pb-14 pt-12 sm:px-8 lg:min-h-[calc(100svh-4rem)] lg:grid-cols-12 lg:items-center lg:gap-16 lg:pb-20 lg:pt-16">
-            <div class="lg:col-span-7">
+        <section class="mx-auto grid max-w-[1200px] gap-12 px-5 pb-14 pt-12 sm:px-8 md:grid-cols-12 md:items-center md:gap-10 lg:min-h-[calc(100svh-4rem)] lg:gap-16 lg:pb-20 lg:pt-16">
+            <div class="md:col-span-7">
                 <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-base-content/60" data-enter>
                     <span>Sukabumi, Jawa Barat</span>
                     <span aria-hidden="true">·</span>
@@ -91,8 +91,8 @@
                 </div>
             </div>
 
-            <div class="lg:col-span-5" data-enter style="--d: 140ms">
-                <figure class="mx-auto max-w-sm overflow-hidden rounded-box border border-base-300 bg-base-200 lg:max-w-none">
+            <div class="md:col-span-5" data-enter style="--d: 140ms">
+                <figure class="mx-auto max-w-sm overflow-hidden rounded-box border border-base-300 bg-base-200 md:max-w-none">
                     <img src="/me.jpg" alt="Maesaraga Kelana" class="aspect-[4/5] w-full object-cover" loading="eager">
                 </figure>
             </div>
@@ -100,14 +100,14 @@
 
         <section id="layanan" class="scroll-mt-16 bg-base-100">
             <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
-                <h2 class="max-w-[18ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                <h2 class="max-w-[18ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]" data-reveal>
                     Yang saya bangun
                 </h2>
-                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70" data-reveal style="--d: 70ms">
                     Tiga bagian pekerjaan, satu alur: dari skema data sampai server yang berjalan.
                 </p>
 
-                <ul class="mt-12 divide-y divide-base-300 border-y border-base-300">
+                <ul class="mt-12 divide-y divide-base-300 border-y border-base-300" data-reveal style="--d: 140ms">
                     <li class="grid gap-4 py-8 sm:grid-cols-12 sm:items-start sm:gap-6">
                         <h3 class="font-display text-2xl font-medium tracking-tight sm:col-span-4">Backend dan API</h3>
                         <p class="text-[15px] leading-7 text-base-content/70 sm:col-span-5">
@@ -147,14 +147,14 @@
 
         <section id="karya" class="scroll-mt-16 bg-base-200">
             <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
-                <h2 class="max-w-[20ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                <h2 class="max-w-[20ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]" data-reveal>
                     Sistem yang sudah berjalan
                 </h2>
-                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70" data-reveal style="--d: 70ms">
                     Empat sistem publik di dua instansi. Semuanya bisa dibuka.
                 </p>
 
-                <div class="mt-12 grid gap-4 sm:grid-cols-2">
+                <div class="mt-12 grid gap-4 sm:grid-cols-2" data-reveal style="--d: 120ms">
                     <a href="https://bpkpd.sukabumikota.go.id" target="_blank" rel="noopener" class="group card border border-base-300 bg-base-100 transition duration-200 hover:-translate-y-0.5 hover:border-base-content/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                         <div class="card-body gap-0 p-6">
                             <div class="flex items-baseline justify-between gap-4 text-sm text-base-content/60">
@@ -240,14 +240,14 @@
 
         <section id="pengalaman" class="scroll-mt-16 bg-base-100">
             <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
-                <h2 class="font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                <h2 class="font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]" data-reveal>
                     Pengalaman kerja
                 </h2>
-                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70" data-reveal style="--d: 70ms">
                     Dua peran, empat sistem, dari maintenance perangkat sampai deployment server.
                 </p>
 
-                <div class="mt-12 divide-y divide-base-300 border-y border-base-300">
+                <div class="mt-12 divide-y divide-base-300 border-y border-base-300" data-reveal style="--d: 120ms">
                     <article class="grid gap-4 py-8 sm:grid-cols-12 sm:gap-6">
                         <div class="sm:col-span-3">
                             <p class="text-sm text-base-content/60">2023—2025</p>
@@ -279,7 +279,7 @@
                     </article>
                 </div>
 
-                <div class="mt-8 grid gap-3 sm:grid-cols-12">
+                <div class="mt-8 grid gap-3 sm:grid-cols-12" data-reveal style="--d: 160ms">
                     <h3 class="text-sm text-base-content/60 sm:col-span-3">Pendidikan</h3>
                     <p class="text-[15px] leading-7 text-base-content/75 sm:col-span-9">
                         SMK Komputer Abdi Bangsa, Rekayasa Perangkat Lunak (RPL), 2017—2020.
@@ -291,20 +291,20 @@
         <section id="kontak" class="scroll-mt-16 bg-base-200">
             <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
                 <p class="text-sm font-medium text-primary">Kontak</p>
-                <h2 class="mt-4 max-w-[22ch] font-display text-[clamp(2.4rem,5.2vw,4.5rem)] font-normal leading-[1.02] tracking-[-0.04em] text-balance">
+                <h2 class="mt-4 max-w-[22ch] font-display text-[clamp(2.4rem,5.2vw,4.5rem)] font-normal leading-[1.02] tracking-[-0.04em] text-balance" data-reveal>
                     Ceritakan sistem yang ingin dibangun.
                 </h2>
-                <p class="mt-6 max-w-[52ch] text-base leading-7 text-base-content/70">
+                <p class="mt-6 max-w-[52ch] text-base leading-7 text-base-content/70" data-reveal style="--d: 70ms">
                     Terbuka untuk proyek freelance, kerja sama, dan posisi penuh waktu sebagai
                     backend atau fullstack web developer.
                 </p>
 
-                <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+                <div class="mt-9 flex flex-col gap-3 sm:flex-row" data-reveal style="--d: 120ms">
                     <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-lg px-6">Email saya</a>
                     <a href="https://wa.me/6285846162554" target="_blank" rel="noopener" class="btn btn-outline btn-lg px-6">WhatsApp</a>
                 </div>
 
-                <dl class="mt-16 grid gap-8 border-t border-base-300 pt-8 text-sm sm:grid-cols-3">
+                <dl class="mt-16 grid gap-8 border-t border-base-300 pt-8 text-sm sm:grid-cols-3" data-reveal style="--d: 180ms">
                     <div>
                         <dt class="text-base-content/60">Alamat</dt>
                         <dd class="mt-2 leading-6">
@@ -317,7 +317,7 @@
                     </div>
                     <div>
                         <dt class="text-base-content/60">Email</dt>
-                        <dd class="mt-2"><a class="link link-hover" href="mailto:maesaraga02@gmail.com">maesaraga02@gmail.com</a></dd>
+                        <dd class="mt-2 break-words"><a class="link link-hover" href="mailto:maesaraga02@gmail.com">maesaraga02@gmail.com</a></dd>
                     </div>
                     <div>
                         <dt class="text-base-content/60">WhatsApp</dt>
@@ -332,8 +332,8 @@
         <div class="mx-auto flex max-w-[1200px] flex-col gap-4 border-t border-base-300 px-5 py-8 text-sm text-base-content/60 sm:flex-row sm:items-center sm:justify-between sm:px-8">
             <p>© {{ date('Y') }} Maesaraga Kelana. Dibangun dengan Laravel, Livewire, dan DaisyUI.</p>
             <nav class="flex flex-wrap items-center gap-x-5 gap-y-2" aria-label="Tautan footer">
-                <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="link link-hover">Unduh CV</a>
-                <a href="#atas" class="link link-hover">Kembali ke atas</a>
+                <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="link link-hover inline-flex min-h-11 items-center">Unduh CV</a>
+                <a href="#atas" class="link link-hover inline-flex min-h-11 items-center">Kembali ke atas</a>
             </nav>
         </div>
     </footer>

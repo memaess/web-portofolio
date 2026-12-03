@@ -17,12 +17,14 @@ Halaman tunggal berisi profil, pengalaman kerja, pendidikan, dan kontak.
 
 ## Fitur
 
-- Hero dengan foto profil, ringkasan, skill, dan unduh CV.
-- Section Tentang, Pengalaman Kerja (timeline), Pendidikan, dan Kontak.
-- Tombol kontak: email (`maesaraga02@gmail.com`), WhatsApp, unduh CV.
+- Hero dengan foto profil, ringkasan, fakta jumlah sistem, dan unduh CV.
+- Section Layanan, Karya (4 sistem berjalan), Pengalaman Kerja, Pendidikan, dan Kontak.
+- Tombol kontak: email (`maesaraga02@gmail.com`), WhatsApp, unduh CV PDF.
 - Tema gelap/terang berbasis daisyUI `theme-controller`; pilihan disimpan di `localStorage`.
+- Transisi tema memakai View Transitions API: lingkaran tema baru membuka dari tombol tema.
+- Animasi scroll ringan (`IntersectionObserver`) pada judul, daftar, kartu, dan kontak.
 - Favicon adaptif: `favicon.png` untuk browser terang, `favicon-dark.png` untuk browser gelap.
-- Responsif: navbar dengan dropdown menu di mobile, grid dan timeline menyesuaikan layar.
+- Responsif: hero dua kolom mulai 768px, menu mobile, target sentuh 44px, tanpa overflow di 320px.
 
 ## Struktur Penting
 
@@ -30,12 +32,12 @@ Halaman tunggal berisi profil, pengalaman kerja, pendidikan, dan kontak.
 app/Models/User.php                         Model user + trait HasRoles
 config/permission.php                       Konfigurasi Spatie Permission
 database/migrations/                        Migrasi user, cache, job, permission
-resources/css/app.css                       Tailwind, daisyUI, tema night/light
-resources/js/app.js                         Persistensi pilihan tema
+resources/css/app.css                       Tailwind, daisyUI, tema, font, animasi
+resources/js/app.js                         Tema + View Transition, reveal, menu mobile
 resources/views/welcome.blade.php           Halaman portofolio (route /)
 routes/web.php                              Route halaman utama
 public/me.jpg                               Foto profil
-public/cv.pdf                                CV untuk diunduh
+public/cv.pdf                               CV untuk diunduh
 public/favicon.png, favicon-dark.png        Favicon adaptif
 public/maess-icon.jpg                       Sumber logo
 ```
@@ -87,6 +89,15 @@ Tema diatur di `resources/css/app.css`:
 ```
 
 `light` adalah tema default. Tombol di navbar menukar ke `night` dan menyimpan pilihan di `localStorage`. Tipografi memakai Red Hat Display untuk judul dan Red Hat Text untuk teks, dimuat lewat plugin font Vite.
+
+## Desain dan Interaksi
+
+- Palette `cool-grey-cobalt`: ground `#eef0f3`, surface `#e3e6eb`, ink `#0b0c0e`, accent `#1f2de6`.
+- Satu sistem: radius kecil, satu accent, tanpa gradient atau shadow dekoratif.
+- Desktop memakai satu section per layar; hero dua kolom mulai 768px.
+- Perubahan tema dianimasikan dengan `clip-path: circle()` dari posisi tombol tema.
+- Blok `[data-reveal]` muncul saat masuk viewport; `prefers-reduced-motion` mematikan animasi.
+- Tanpa JavaScript, konten tetap terlihat (animasi hanya lapisan tambahan).
 
 ## Branch
 
