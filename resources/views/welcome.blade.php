@@ -1,10 +1,17 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="night" class="scroll-smooth">
+<html lang="id" data-theme="light" data-type="service" class="scroll-smooth">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Maesaraga Kelana — Fullstack Web Developer</title>
-    <meta name="description" content="Portofolio Maesaraga Kelana, Fullstack Web Developer dengan fokus pada backend engineering, pengelolaan data, dan perancangan sistem.">
+    <title>Maesaraga Kelana — Fullstack Web Developer di Sukabumi</title>
+    <meta name="description" content="Portofolio Maesaraga Kelana, fullstack web developer di Sukabumi. Membangun aplikasi web dari antarmuka sampai database, API, dan deployment.">
+    <meta name="page-type" content="service">
+    <meta name="site-kind" content="other">
+    <meta property="og:title" content="Maesaraga Kelana — Fullstack Web Developer">
+    <meta property="og:description" content="Empat sistem pemerintahan dan desa sudah berjalan. Backend, data, dan perancangan sistem.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/me.jpg">
+    <meta name="theme-color" content="#eef0f3">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="icon" type="image/png" href="/favicon-dark.png" media="(prefers-color-scheme: dark)">
     <link rel="apple-touch-icon" href="/favicon-dark.png">
@@ -12,40 +19,46 @@
 </head>
 <body class="antialiased">
 
-    <header class="sticky top-0 z-50 border-b border-base-300 bg-base-100/80 backdrop-blur">
-        <div class="navbar mx-auto max-w-6xl px-4 sm:px-6">
+    <a href="#layanan" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-field focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-content">
+        Lewati ke konten
+    </a>
+
+    <header class="sticky top-0 z-50 bg-base-100/85 backdrop-blur">
+        <div class="navbar mx-auto h-16 max-w-[1200px] px-5 sm:px-8">
             <div class="navbar-start">
-                <a href="#top" class="btn btn-ghost gap-2 px-2 font-semibold">
-                    <img src="/favicon-dark.png" alt="Logo Maesaraga Kelana" width="36" height="36" class="size-9 rounded-box ring-1 ring-base-300">
-                    <span class="hidden sm:inline">Maesaraga Kelana</span>
+                <a href="#atas" class="btn btn-ghost gap-2.5 px-1.5">
+                    <img src="/favicon-dark.png" alt="Logo Maesaraga Kelana" width="32" height="32" class="size-8 rounded-field ring-1 ring-base-300">
+                    <span class="font-display text-[15px] font-medium tracking-tight">Maesaraga Kelana</span>
                 </a>
             </div>
 
-            <div class="navbar-center hidden md:flex">
-                <ul class="menu menu-horizontal gap-1">
-                    <li><a href="#tentang">Tentang</a></li>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal gap-0.5 text-sm">
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#karya">Karya</a></li>
                     <li><a href="#pengalaman">Pengalaman</a></li>
-                    <li><a href="#pendidikan">Pendidikan</a></li>
                 </ul>
             </div>
 
-            <div class="navbar-end gap-2">
-                <label class="swap swap-rotate btn btn-ghost btn-circle btn-sm" title="Ganti tema terang/gelap">
-                    <input type="checkbox" value="light" class="theme-controller" aria-label="Ganti tema terang/gelap" />
-                    <svg class="swap-off size-5" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
-                    </svg>
-                    <svg class="swap-on size-5" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
+            <div class="navbar-end gap-1.5">
+                <label class="swap swap-rotate btn btn-ghost btn-circle btn-sm" title="Ganti tema terang atau gelap">
+                    <input type="checkbox" value="night" class="theme-controller" aria-label="Ganti tema terang atau gelap" />
+                    <svg class="swap-off size-[18px]" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
                     </svg>
+                    <svg class="swap-on size-[18px]" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+                    </svg>
                 </label>
-                <a href="#kontak" class="btn btn-sm hidden md:inline-flex">Kontak</a>
-                <details class="dropdown dropdown-end md:hidden">
+
+                <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-sm hidden sm:inline-flex">Email saya</a>
+
+                <details class="dropdown dropdown-end lg:hidden">
                     <summary class="btn btn-ghost btn-sm">Menu</summary>
                     <ul class="menu dropdown-content z-50 mt-2 w-52 rounded-box bg-base-200 p-2 shadow-xl">
-                        <li><a href="#tentang">Tentang</a></li>
+                        <li><a href="#layanan">Layanan</a></li>
+                        <li><a href="#karya">Karya</a></li>
                         <li><a href="#pengalaman">Pengalaman</a></li>
-                        <li><a href="#pendidikan">Pendidikan</a></li>
                         <li><a href="#kontak">Kontak</a></li>
                     </ul>
                 </details>
@@ -53,214 +66,276 @@
         </div>
     </header>
 
-    <main id="top">
-        <section class="hero bg-base-100">
-            <div class="hero-content mx-auto w-full max-w-6xl flex-col gap-12 px-4 py-16 sm:px-6 lg:flex-row lg:justify-between lg:py-24">
-                <div class="max-w-xl">
-                    <span class="badge badge-outline">Terbuka untuk freelance &amp; full-time</span>
-
-                    <h1 class="mt-6 text-4xl font-black leading-tight tracking-tight sm:text-6xl">
-                        Fullstack<br>
-                        <span class="text-primary">Web Developer</span>
-                    </h1>
-
-                    <p class="mt-6 text-lg leading-relaxed text-base-content/70">
-                        Fokus pada <strong class="text-base-content">backend engineering</strong>,
-                        pengelolaan data, dan perancangan sistem. Membangun aplikasi web
-                        end-to-end: antarmuka, business logic, database, hingga integrasi API.
-                    </p>
-
-                    <div class="mt-8 flex flex-wrap gap-3">
-                        <a href="#pengalaman" class="btn btn-primary">Lihat Pengalaman</a>
-                        <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="btn">Unduh CV</a>
-                    </div>
-
-                    <div class="mt-8 flex flex-wrap gap-2">
-                        @foreach (['PHP', 'Laravel', 'Livewire', 'TailwindCSS', 'DaisyUI', 'React', 'VueJS', 'MySQL', 'MongoDB', 'Docker'] as $skill)
-                            <span class="badge badge-ghost">{{ $skill }}</span>
-                        @endforeach
-                    </div>
-                </div>
-
-                <div class="card w-full max-w-sm bg-base-200 shadow-xl">
-                    <figure>
-                        <img src="/me.jpg" alt="Foto Maesaraga Kelana" class="aspect-4/5 w-full object-cover" loading="eager">
-                    </figure>
-                    <div class="card-body gap-1">
-                        <p class="text-xs uppercase tracking-wider text-base-content/60">Berbasis di</p>
-                        <p class="card-title text-base">Sukabumi, Jawa Barat</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="tentang" class="bg-base-200">
-            <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-                <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Tentang</h2>
-                <p class="mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
-                    Solusi efisien, terstruktur, scalable, dan mudah dipelihara.
+    <main id="atas">
+        <section class="mx-auto grid max-w-[1200px] gap-12 px-5 pb-14 pt-12 sm:px-8 lg:min-h-[calc(100svh-4rem)] lg:grid-cols-12 lg:items-center lg:gap-16 lg:pb-20 lg:pt-16">
+            <div class="lg:col-span-7">
+                <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-base-content/60" data-enter>
+                    <span>Sukabumi, Jawa Barat</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="text-base-content">Terbuka untuk proyek dan posisi penuh waktu</span>
                 </p>
 
-                <div class="mt-10 grid gap-6 md:grid-cols-3">
-                    <div class="card bg-base-100">
-                        <div class="card-body">
-                            <span class="text-2xl">⚙️</span>
-                            <h3 class="card-title text-base">Backend Engineering</h3>
-                            <p class="text-sm leading-relaxed text-base-content/70">
-                                Business logic, RESTful API, autentikasi, dan integrasi layanan
-                                dengan pendekatan yang rapi dan teruji.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card bg-base-100">
-                        <div class="card-body">
-                            <span class="text-2xl">🗄️</span>
-                            <h3 class="card-title text-base">Data &amp; Database</h3>
-                            <p class="text-sm leading-relaxed text-base-content/70">
-                                Perancangan skema, query efisien, dan pengelolaan data untuk
-                                kebutuhan operasional maupun pelaporan.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="card bg-base-100">
-                        <div class="card-body">
-                            <span class="text-2xl">🧩</span>
-                            <h3 class="card-title text-base">Perancangan Sistem</h3>
-                            <p class="text-sm leading-relaxed text-base-content/70">
-                                Menerjemahkan kebutuhan menjadi alur sistem dan UI/UX yang
-                                jelas, dari desain database sampai deployment.
-                            </p>
-                        </div>
-                    </div>
+                <h1 class="mt-6 max-w-[15ch] font-display text-[clamp(2.8rem,6.2vw,5.5rem)] font-normal leading-[0.98] tracking-[-0.045em] text-balance" data-enter style="--d: 60ms">
+                    Fullstack web developer di <span class="text-primary">Sukabumi.</span>
+                </h1>
+
+                <p class="mt-7 max-w-[48ch] text-[17px] leading-7 text-base-content/75" data-enter style="--d: 120ms">
+                    Saya membangun aplikasi web dari antarmuka sampai database dan integrasi API.
+                    Empat sistem pemerintahan dan desa sudah berjalan, dengan fokus pada backend,
+                    data, dan perancangan sistem.
+                </p>
+
+                <div class="mt-9 flex flex-col gap-3 sm:flex-row" data-enter style="--d: 180ms">
+                    <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-lg px-6">Email saya</a>
+                    <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="btn btn-outline btn-lg px-6">Unduh CV</a>
                 </div>
+            </div>
+
+            <div class="lg:col-span-5" data-enter style="--d: 140ms">
+                <figure class="mx-auto max-w-sm overflow-hidden rounded-box border border-base-300 bg-base-200 lg:max-w-none">
+                    <img src="/me.jpg" alt="Maesaraga Kelana" class="aspect-[4/5] w-full object-cover" loading="eager">
+                </figure>
             </div>
         </section>
 
-        <section id="pengalaman" class="bg-base-100">
-            <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-                <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Pengalaman Kerja</h2>
-                <p class="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">Jejak profesional</p>
+        <section id="layanan" class="scroll-mt-16 bg-base-100">
+            <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
+                <h2 class="max-w-[18ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                    Yang saya bangun
+                </h2>
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                    Tiga bagian pekerjaan, satu alur: dari skema data sampai server yang berjalan.
+                </p>
 
-                <ul class="timeline timeline-vertical timeline-snap-icon max-md:timeline-compact mt-12">
-                    <li>
-                        <div class="timeline-middle">
-                            <span class="grid size-4 place-items-center rounded-full bg-primary"></span>
-                        </div>
-                        <div class="timeline-start mb-10 md:text-end">
-                            <span class="badge badge-primary">2023 — 2025</span>
-                        </div>
-                        <div class="timeline-end timeline-box mb-10 w-full md:ml-8">
-                            <h3 class="font-bold">Badan Pengelolaan Keuangan dan Pendapatan Daerah</h3>
-                            <p class="text-sm font-medium text-primary">Tenaga Kerja Sukarela — IT Support</p>
-                            <ul class="mt-3 list-disc space-y-1 pl-4 text-sm leading-relaxed text-base-content/70">
-                                <li>Maintenance perangkat keras kantor.</li>
-                                <li>Merancang database, desain, dan UI/UX untuk website internal dan eksternal dinas.</li>
-                                <li>Membangun website profil dinas BPKPD.</li>
-                                <li>Membangun aplikasi Document Management System (DMS).</li>
-                            </ul>
-                            <div class="mt-4 flex flex-wrap gap-2">
-                                @foreach (['PHP 8.0', 'Laravel 10', 'Livewire v2', 'TailwindCSS v3', 'AdminLTE 4', 'Bootstrap 4', 'MySQL', 'VPS', 'Apache 2.4'] as $stack)
-                                    <span class="badge badge-outline badge-sm">{{ $stack }}</span>
-                                @endforeach
-                            </div>
-                            <div class="mt-4 flex flex-wrap gap-2 text-sm">
-                                <a class="link link-primary link-hover" href="https://bpkpd.sukabumikota.go.id" target="_blank" rel="noopener">bpkpd.sukabumikota.go.id</a>
-                                <a class="link link-primary link-hover" href="https://sekrebpkpd.sukabumikota.go.id" target="_blank" rel="noopener">sekrebpkpd.sukabumikota.go.id</a>
-                            </div>
+                <ul class="mt-12 divide-y divide-base-300 border-y border-base-300">
+                    <li class="grid gap-4 py-8 sm:grid-cols-12 sm:items-start sm:gap-6">
+                        <h3 class="font-display text-2xl font-medium tracking-tight sm:col-span-4">Backend dan API</h3>
+                        <p class="text-[15px] leading-7 text-base-content/70 sm:col-span-5">
+                            Laravel, Livewire, REST API, autentikasi, dan integrasi layanan.
+                        </p>
+                        <div class="flex flex-wrap gap-2 sm:col-span-3 sm:justify-end">
+                            <span class="badge badge-ghost">Laravel</span>
+                            <span class="badge badge-ghost">PHP</span>
+                            <span class="badge badge-ghost">Livewire</span>
                         </div>
                     </li>
-
-                    <li>
-                        <hr class="bg-primary">
-                        <div class="timeline-middle">
-                            <span class="grid size-4 place-items-center rounded-full bg-primary"></span>
+                    <li class="grid gap-4 py-8 sm:grid-cols-12 sm:items-start sm:gap-6">
+                        <h3 class="font-display text-2xl font-medium tracking-tight sm:col-span-4">Database dan data</h3>
+                        <p class="text-[15px] leading-7 text-base-content/70 sm:col-span-5">
+                            Skema, migrasi, query, dan pengolahan data operasional.
+                        </p>
+                        <div class="flex flex-wrap gap-2 sm:col-span-3 sm:justify-end">
+                            <span class="badge badge-ghost">MySQL</span>
+                            <span class="badge badge-ghost">MongoDB</span>
+                            <span class="badge badge-ghost">SQLite</span>
                         </div>
-                        <div class="timeline-start mb-10 md:text-end">
-                            <span class="badge badge-primary">2025 — 2026</span>
-                        </div>
-                        <div class="timeline-end timeline-box mb-10 w-full md:ml-8">
-                            <h3 class="font-bold">CHIRO IT SOLUTION</h3>
-                            <p class="text-sm font-medium text-primary">Freelance Worker</p>
-                            <ul class="mt-3 list-disc space-y-1 pl-4 text-sm leading-relaxed text-base-content/70">
-                                <li>Membuat website profil Desa Cicadas.</li>
-                                <li>Membuat website dashboard integrasi data pajak bumi dan bangunan (PBB).</li>
-                            </ul>
-                            <div class="mt-4 flex flex-wrap gap-2">
-                                @foreach (['PHP 8.2', 'Laravel 12', 'Livewire v4', 'React', 'ViteJS', 'DaisyUI', 'TailwindCSS v4', 'RESTful API', 'MySQL', 'MongoDB', 'Docker'] as $stack)
-                                    <span class="badge badge-outline badge-sm">{{ $stack }}</span>
-                                @endforeach
-                            </div>
-                            <div class="mt-4 flex flex-wrap gap-2 text-sm">
-                                <a class="link link-primary link-hover" href="https://desacicadas.id" target="_blank" rel="noopener">desacicadas.id</a>
-                                <a class="link link-primary link-hover" href="http://uptdppd.sukabumikota.go.id" target="_blank" rel="noopener">uptdppd.sukabumikota.go.id</a>
-                            </div>
+                    </li>
+                    <li class="grid gap-4 py-8 sm:grid-cols-12 sm:items-start sm:gap-6">
+                        <h3 class="font-display text-2xl font-medium tracking-tight sm:col-span-4">Sistem dan deployment</h3>
+                        <p class="text-[15px] leading-7 text-base-content/70 sm:col-span-5">
+                            Perancangan alur, UI/UX, server VPS, Docker, dan Apache.
+                        </p>
+                        <div class="flex flex-wrap gap-2 sm:col-span-3 sm:justify-end">
+                            <span class="badge badge-ghost">Docker</span>
+                            <span class="badge badge-ghost">VPS</span>
+                            <span class="badge badge-ghost">Apache</span>
                         </div>
                     </li>
                 </ul>
             </div>
         </section>
 
-        <section id="pendidikan" class="bg-base-200">
-            <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-                <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Pendidikan Terakhir</h2>
-                <p class="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">SMK Komputer Abdi Bangsa</p>
+        <section id="karya" class="scroll-mt-16 bg-base-200">
+            <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
+                <h2 class="max-w-[20ch] font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                    Sistem yang sudah berjalan
+                </h2>
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                    Empat sistem publik di dua instansi. Semuanya bisa dibuka.
+                </p>
 
-                <div class="card mt-8 bg-base-100 sm:card-side">
-                    <div class="card-body sm:flex-row sm:items-center sm:justify-between">
-                        <div>
-                            <h3 class="card-title">Rekayasa Perangkat Lunak (RPL)</h3>
-                            <p class="text-sm text-base-content/60">Sukabumi, Jawa Barat</p>
+                <div class="mt-12 grid gap-4 sm:grid-cols-2">
+                    <a href="https://bpkpd.sukabumikota.go.id" target="_blank" rel="noopener" class="group card border border-base-300 bg-base-100 transition duration-200 hover:-translate-y-0.5 hover:border-base-content/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                        <div class="card-body gap-0 p-6">
+                            <div class="flex items-baseline justify-between gap-4 text-sm text-base-content/60">
+                                <span>BPKPD Kota Sukabumi</span>
+                                <span>2023—2025</span>
+                            </div>
+                            <h3 class="mt-3 font-display text-2xl font-medium tracking-tight">Website profil dinas</h3>
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                <span class="badge badge-outline badge-sm">Laravel 10</span>
+                                <span class="badge badge-outline badge-sm">Livewire</span>
+                                <span class="badge badge-outline badge-sm">TailwindCSS</span>
+                                <span class="badge badge-outline badge-sm">MySQL</span>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-base-300 pt-4 text-sm">
+                                <span class="text-base-content/60">bpkpd.sukabumikota.go.id</span>
+                                <span aria-hidden="true" class="transition duration-200 group-hover:translate-x-0.5">↗</span>
+                            </div>
                         </div>
-                        <span class="badge badge-primary badge-lg">2017 — 2020</span>
-                    </div>
+                    </a>
+
+                    <a href="https://sekrebpkpd.sukabumikota.go.id" target="_blank" rel="noopener" class="group card border border-base-300 bg-base-100 transition duration-200 hover:-translate-y-0.5 hover:border-base-content/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                        <div class="card-body gap-0 p-6">
+                            <div class="flex items-baseline justify-between gap-4 text-sm text-base-content/60">
+                                <span>Sekretariat BPKPD</span>
+                                <span>2023—2025</span>
+                            </div>
+                            <h3 class="mt-3 font-display text-2xl font-medium tracking-tight">Document Management System</h3>
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                <span class="badge badge-outline badge-sm">Laravel 10</span>
+                                <span class="badge badge-outline badge-sm">Livewire</span>
+                                <span class="badge badge-outline badge-sm">AdminLTE</span>
+                                <span class="badge badge-outline badge-sm">MySQL</span>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-base-300 pt-4 text-sm">
+                                <span class="text-base-content/60">sekrebpkpd.sukabumikota.go.id</span>
+                                <span aria-hidden="true" class="transition duration-200 group-hover:translate-x-0.5">↗</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://desacicadas.id" target="_blank" rel="noopener" class="group card border border-base-300 bg-base-100 transition duration-200 hover:-translate-y-0.5 hover:border-base-content/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                        <div class="card-body gap-0 p-6">
+                            <div class="flex items-baseline justify-between gap-4 text-sm text-base-content/60">
+                                <span>Desa Cicadas</span>
+                                <span>2025—2026</span>
+                            </div>
+                            <h3 class="mt-3 font-display text-2xl font-medium tracking-tight">Website profil desa</h3>
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                <span class="badge badge-outline badge-sm">React</span>
+                                <span class="badge badge-outline badge-sm">ViteJS</span>
+                                <span class="badge badge-outline badge-sm">REST API</span>
+                                <span class="badge badge-outline badge-sm">MongoDB</span>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-base-300 pt-4 text-sm">
+                                <span class="text-base-content/60">desacicadas.id</span>
+                                <span aria-hidden="true" class="transition duration-200 group-hover:translate-x-0.5">↗</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="http://uptdppd.sukabumikota.go.id" target="_blank" rel="noopener" class="group card border border-base-300 bg-base-100 transition duration-200 hover:-translate-y-0.5 hover:border-base-content/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                        <div class="card-body gap-0 p-6">
+                            <div class="flex items-baseline justify-between gap-4 text-sm text-base-content/60">
+                                <span>UPTD PPD Sukabumi</span>
+                                <span>2025—2026</span>
+                            </div>
+                            <h3 class="mt-3 font-display text-2xl font-medium tracking-tight">Dashboard integrasi PBB</h3>
+                            <div class="mt-5 flex flex-wrap gap-2">
+                                <span class="badge badge-outline badge-sm">Laravel 12</span>
+                                <span class="badge badge-outline badge-sm">Livewire 4</span>
+                                <span class="badge badge-outline badge-sm">DaisyUI</span>
+                                <span class="badge badge-outline badge-sm">MySQL</span>
+                            </div>
+                            <div class="mt-8 flex items-center justify-between border-t border-base-300 pt-4 text-sm">
+                                <span class="text-base-content/60">uptdppd.sukabumikota.go.id</span>
+                                <span aria-hidden="true" class="transition duration-200 group-hover:translate-x-0.5">↗</span>
+                            </div>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <section id="kontak" class="bg-base-100">
-            <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
-                <div class="card mx-auto max-w-2xl bg-base-200">
-                    <div class="card-body items-center text-center">
-                        <h2 class="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Kontak</h2>
-                        <p class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Mari bangun sesuatu bersama.</p>
-                        <p class="mt-4 max-w-lg text-base-content/70">
-                            Terbuka untuk proyek freelance, kerja sama, maupun posisi full-time
-                            sebagai backend atau fullstack web developer.
-                        </p>
+        <section id="pengalaman" class="scroll-mt-16 bg-base-100">
+            <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
+                <h2 class="font-display text-[clamp(2.2rem,4.4vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.035em]">
+                    Pengalaman kerja
+                </h2>
+                <p class="mt-5 max-w-[52ch] text-base leading-7 text-base-content/70">
+                    Dua peran, empat sistem, dari maintenance perangkat sampai deployment server.
+                </p>
 
-                        <div class="mt-6 flex w-full max-w-md items-start gap-3 rounded-box border border-base-300 p-5 text-left">
-                            <svg class="mt-0.5 size-5 shrink-0 text-primary" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-                            </svg>
-                            <div>
-                                <p class="text-xs font-semibold uppercase tracking-wider text-base-content/50">Alamat</p>
-                                <address class="mt-1 text-sm not-italic leading-relaxed text-base-content/80">
-                                    JL. Bhineka Karya Rt.003 / 006, Kel. Karamat,<br>
-                                    Kec. Gunung Puyuh, Kota Sukabumi,<br>
-                                    Jawa Barat, Indonesia, 43122
-                                </address>
-                            </div>
+                <div class="mt-12 divide-y divide-base-300 border-y border-base-300">
+                    <article class="grid gap-4 py-8 sm:grid-cols-12 sm:gap-6">
+                        <div class="sm:col-span-3">
+                            <p class="text-sm text-base-content/60">2023—2025</p>
+                            <p class="mt-1 text-sm text-base-content/60">Kota Sukabumi</p>
                         </div>
-
-                        <div class="card-actions mt-6 justify-center">
-                            <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary">Email Saya</a>
-                            <a href="https://wa.me/6285846162554" target="_blank" rel="noopener" class="btn btn-success">WhatsApp</a>
-                            <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="btn">Unduh CV</a>
+                        <div class="sm:col-span-9">
+                            <h3 class="font-display text-2xl font-medium tracking-tight">IT Support, Tenaga Kerja Sukarela</h3>
+                            <p class="mt-1 text-sm text-base-content/60">Badan Pengelolaan Keuangan dan Pendapatan Daerah</p>
+                            <ul class="mt-4 list-disc space-y-1.5 pl-4 text-[15px] leading-7 text-base-content/75">
+                                <li>Maintenance perangkat keras kantor.</li>
+                                <li>Merancang database, desain, dan UI/UX website internal dan eksternal.</li>
+                                <li>Membangun website profil dinas dan Document Management System.</li>
+                            </ul>
                         </div>
-                    </div>
+                    </article>
+                    <article class="grid gap-4 py-8 sm:grid-cols-12 sm:gap-6">
+                        <div class="sm:col-span-3">
+                            <p class="text-sm text-base-content/60">2025—2026</p>
+                            <p class="mt-1 text-sm text-base-content/60">Freelance</p>
+                        </div>
+                        <div class="sm:col-span-9">
+                            <h3 class="font-display text-2xl font-medium tracking-tight">Freelance worker</h3>
+                            <p class="mt-1 text-sm text-base-content/60">CHIRO IT Solution</p>
+                            <ul class="mt-4 list-disc space-y-1.5 pl-4 text-[15px] leading-7 text-base-content/75">
+                                <li>Membangun website profil Desa Cicadas.</li>
+                                <li>Membangun dashboard integrasi data pajak bumi dan bangunan (PBB).</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
+
+                <div class="mt-8 grid gap-3 sm:grid-cols-12">
+                    <h3 class="text-sm text-base-content/60 sm:col-span-3">Pendidikan</h3>
+                    <p class="text-[15px] leading-7 text-base-content/75 sm:col-span-9">
+                        SMK Komputer Abdi Bangsa, Rekayasa Perangkat Lunak (RPL), 2017—2020.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="scroll-mt-16 bg-base-200">
+            <div class="mx-auto flex min-h-[calc(100svh-4rem)] max-w-[1200px] flex-col justify-center px-5 py-20 sm:px-8 lg:py-24">
+                <p class="text-sm font-medium text-primary">Kontak</p>
+                <h2 class="mt-4 max-w-[22ch] font-display text-[clamp(2.4rem,5.2vw,4.5rem)] font-normal leading-[1.02] tracking-[-0.04em] text-balance">
+                    Ceritakan sistem yang ingin dibangun.
+                </h2>
+                <p class="mt-6 max-w-[52ch] text-base leading-7 text-base-content/70">
+                    Terbuka untuk proyek freelance, kerja sama, dan posisi penuh waktu sebagai
+                    backend atau fullstack web developer.
+                </p>
+
+                <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+                    <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-lg px-6">Email saya</a>
+                    <a href="https://wa.me/6285846162554" target="_blank" rel="noopener" class="btn btn-outline btn-lg px-6">WhatsApp</a>
+                </div>
+
+                <dl class="mt-16 grid gap-8 border-t border-base-300 pt-8 text-sm sm:grid-cols-3">
+                    <div>
+                        <dt class="text-base-content/60">Alamat</dt>
+                        <dd class="mt-2 leading-6">
+                            <address class="not-italic">
+                                JL. Bhineka Karya Rt.003 / 006, Kel. Karamat,<br>
+                                Kec. Gunung Puyuh, Kota Sukabumi,<br>
+                                Jawa Barat, Indonesia, 43122
+                            </address>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt class="text-base-content/60">Email</dt>
+                        <dd class="mt-2"><a class="link link-hover" href="mailto:maesaraga02@gmail.com">maesaraga02@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt class="text-base-content/60">WhatsApp</dt>
+                        <dd class="mt-2"><a class="link link-hover" href="https://wa.me/6285846162554" target="_blank" rel="noopener">0858 4616 2554</a></dd>
+                    </div>
+                </dl>
             </div>
         </section>
     </main>
 
-    <footer class="footer sm:footer-horizontal footer-center border-t border-base-300 bg-base-200 p-6 text-sm text-base-content/60">
-        <aside>
-            <p>© {{ date('Y') }} Maesaraga Kelana. Dibangun dengan Laravel, Livewire, TailwindCSS &amp; DaisyUI.</p>
-        </aside>
-        <nav>
-            <a href="#top" class="link link-hover">Kembali ke atas ↑</a>
-        </nav>
+    <footer class="bg-base-200">
+        <div class="mx-auto flex max-w-[1200px] flex-col gap-4 border-t border-base-300 px-5 py-8 text-sm text-base-content/60 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+            <p>© {{ date('Y') }} Maesaraga Kelana. Dibangun dengan Laravel, Livewire, dan DaisyUI.</p>
+            <nav class="flex flex-wrap items-center gap-x-5 gap-y-2" aria-label="Tautan footer">
+                <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="link link-hover">Unduh CV</a>
+                <a href="#atas" class="link link-hover">Kembali ke atas</a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>

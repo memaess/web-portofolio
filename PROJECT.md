@@ -82,11 +82,11 @@ Tema diatur di `resources/css/app.css`:
 
 ```css
 @plugin "daisyui" {
-    themes: night --default, light;
+    themes: light --default, night;
 }
 ```
 
-`night` adalah tema default. Tombol di navbar menukar ke `light` dan menyimpan pilihan di `localStorage`.
+`light` adalah tema default. Tombol di navbar menukar ke `night` dan menyimpan pilihan di `localStorage`. Tipografi memakai Red Hat Display untuk judul dan Red Hat Text untuk teks, dimuat lewat plugin font Vite.
 
 ## Branch
 

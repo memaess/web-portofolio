@@ -1,9 +1,9 @@
 const themeToggle = document.querySelector('.theme-controller');
 
 if (themeToggle) {
-    themeToggle.checked = localStorage.getItem('theme') === 'light';
+    themeToggle.checked = localStorage.getItem('theme') === 'night';
 
     themeToggle.addEventListener('change', () => {
-        localStorage.setItem('theme', themeToggle.checked ? 'light' : 'night');
+        localStorage.setItem('theme', themeToggle.checked ? 'night' : 'light');
     });
 }
