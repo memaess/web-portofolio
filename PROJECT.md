@@ -35,7 +35,7 @@ resources/js/app.js                         Persistensi pilihan tema
 resources/views/welcome.blade.php           Halaman portofolio (route /)
 routes/web.php                              Route halaman utama
 public/me.jpg                               Foto profil
-public/cv.png                               CV untuk diunduh
+public/cv.pdf                                CV untuk diunduh
 public/favicon.png, favicon-dark.png        Favicon adaptif
 public/maess-icon.jpg                       Sumber logo
 ```

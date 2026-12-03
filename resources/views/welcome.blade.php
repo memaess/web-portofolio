@@ -72,7 +72,7 @@
 
                     <div class="mt-8 flex flex-wrap gap-3">
                         <a href="#pengalaman" class="btn btn-primary">Lihat Pengalaman</a>
-                        <a href="/cv.png" download="CV-Maesaraga-Kelana.png" class="btn">Unduh CV</a>
+                        <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="btn">Unduh CV</a>
                     </div>
 
                     <div class="mt-8 flex flex-wrap gap-2">
@@ -246,7 +246,7 @@
                         <div class="card-actions mt-6 justify-center">
                             <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary">Email Saya</a>
                             <a href="https://wa.me/6285846162554" target="_blank" rel="noopener" class="btn btn-success">WhatsApp</a>
-                            <a href="/cv.png" download="CV-Maesaraga-Kelana.png" class="btn">Unduh CV</a>
+                            <a href="/cv.pdf" download="CV-Maesaraga-Kelana.pdf" class="btn">Unduh CV</a>
                         </div>
                     </div>
                 </div>
