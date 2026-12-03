@@ -24,7 +24,8 @@ Halaman tunggal berisi profil, pengalaman kerja, pendidikan, dan kontak.
 - Transisi tema memakai View Transitions API: lingkaran tema baru membuka dari tombol tema.
 - Animasi scroll ringan (`IntersectionObserver`) pada judul, daftar, kartu, dan kontak.
 - Favicon adaptif: `favicon.png` untuk browser terang, `favicon-dark.png` untuk browser gelap.
-- Responsif: hero dua kolom mulai 768px, menu mobile, target sentuh 44px, tanpa overflow di 320px.
+- Responsif: hero dua kolom dan link navbar mulai 768px, dropdown di bawahnya, nama brand disembunyikan di bawah 360px, target sentuh 44px, tanpa overflow 320–1920px.
+- Diaudit pada 320, 360, 390, 414, 640, 768, 820, 1024, 1280, dan 1920px tanpa overflow atau overlap navbar.
 
 ## Struktur Penting
 
@@ -94,7 +95,9 @@ Tema diatur di `resources/css/app.css`:
 
 - Palette `cool-grey-cobalt`: ground `#eef0f3`, surface `#e3e6eb`, ink `#0b0c0e`, accent `#1f2de6`.
 - Satu sistem: radius kecil, satu accent, tanpa gradient atau shadow dekoratif.
-- Desktop memakai satu section per layar; hero dua kolom mulai 768px.
+- Desktop/tablet memakai satu section per layar; mobile tumbuh mengikuti konten.
+- Hero dua kolom mulai 768px dan memenuhi layar pertama (`min-height`) di tablet ke atas.
+- Navbar: link horizontal mulai 768px, dropdown di bawah 768px, nama brand disembunyikan di bawah 360px.
 - Perubahan tema dianimasikan dengan `clip-path: circle()` dari posisi tombol tema.
 - Blok `[data-reveal]` muncul saat masuk viewport; `prefers-reduced-motion` mematikan animasi.
 - Tanpa JavaScript, konten tetap terlihat (animasi hanya lapisan tambahan).

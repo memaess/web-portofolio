@@ -28,11 +28,11 @@
             <div class="navbar-start">
                 <a href="#atas" class="btn btn-ghost gap-2.5 px-1.5">
                     <img src="/favicon-dark.png" alt="Logo Maesaraga Kelana" width="32" height="32" class="size-8 rounded-field ring-1 ring-base-300">
-                    <span class="font-display text-[15px] font-medium tracking-tight">Maesaraga Kelana</span>
+                    <span class="font-display text-[15px] font-medium tracking-tight max-[359px]:hidden">Maesaraga Kelana</span>
                 </a>
             </div>
 
-            <div class="navbar-center hidden lg:flex">
+            <div class="navbar-center hidden md:flex">
                 <ul class="menu menu-horizontal gap-0.5 text-sm">
                     <li><a href="#layanan">Layanan</a></li>
                     <li><a href="#karya">Karya</a></li>
@@ -53,7 +53,7 @@
 
                 <a href="mailto:maesaraga02@gmail.com" class="btn btn-primary btn-sm hidden sm:inline-flex">Email saya</a>
 
-                <details class="dropdown dropdown-end lg:hidden">
+                <details class="dropdown dropdown-end md:hidden">
                     <summary class="btn btn-ghost btn-sm h-11 px-3">Menu</summary>
                     <ul class="menu dropdown-content z-50 mt-2 w-52 rounded-box bg-base-200 p-2 shadow-xl">
                         <li><a href="#layanan">Layanan</a></li>
@@ -67,7 +67,7 @@
     </header>
 
     <main id="atas">
-        <section class="mx-auto grid max-w-[1200px] gap-12 px-5 pb-14 pt-12 sm:px-8 md:grid-cols-12 md:items-center md:gap-10 lg:min-h-[calc(100svh-4rem)] lg:gap-16 lg:pb-20 lg:pt-16">
+        <section class="mx-auto grid max-w-[1200px] gap-12 px-5 pb-14 pt-12 sm:px-8 md:min-h-[calc(100svh-4rem)] md:grid-cols-12 md:items-center md:gap-10 lg:gap-16 lg:pb-20 lg:pt-16">
             <div class="md:col-span-7">
                 <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-base-content/60" data-enter>
                     <span>Sukabumi, Jawa Barat</span>
